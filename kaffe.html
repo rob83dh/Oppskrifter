@@ -480,6 +480,37 @@ var OPPSKRIFTER = [
     ]
   },
   {
+    id: 'switch-antibarist',
+    metode: 'pourover',
+    navn: 'Hario Switch – lukket, åpen, lukket',
+    fra: 'Antibarist',
+    kort: 'Husoppskrift på Switch Neo: 15 g, tre hellinger, ferdig ca. 3 min',
+    kilde: 'Instagram-innlegg fra Antibarist (18. nov. 2026, 365 likes)',
+    lenke: 'https://www.instagram.com/p/Df4oKGlDOPv/',
+    kaffe: 15, vann: 240, temp: '93 °C',
+    kvern: '<b>Middels grov.</b> Comandante 30–32 klikk. Fellow Opus: <b>ca. 6</b> (omregnet via C40).',
+    utstyr: ['Hario Switch (Neo) med papirfilter', 'Karaffe', 'Vekt med tidtaker', 'Svanehalskanne'],
+    forbered: [
+      'Varm vannet til <b>93 °C</b>.',
+      'Skyll filteret og varm karaffen. Tøm.',
+      'Sett switchen i <b>lukket</b> stilling.',
+      'Mal <b>{k} g</b> kaffe, ha den i filteret og nullstill vekta.'
+    ],
+    steg: [
+      {t: 0,   til: 40,  tekst: 'Blooming', hvordan: 'Switchen lukket. Hell sakte, ca. 10 sekunder.'},
+      {t: 30,  tekst: 'Åpne switchen', hvordan: 'La bloomingen renne ut.'},
+      {t: 50,  til: 140, tekst: '2. helling', hvordan: 'Switchen åpen. La det renne helt ut.'},
+      {t: 100, til: 240, tekst: '3. helling', hvordan: 'Lukk switchen og hell bare i midten.'},
+      {t: 140, tekst: 'Åpne switchen', hvordan: 'La det dryppe gjennom.'},
+      {t: 180, slutt: true, tekst: 'Gjennomrent', hvordan: 'Server.'}
+    ],
+    notat: [
+      'Kortet oppgir vann i ml; 1 ml = 1 g på vekta.',
+      'Oppskriften er for naturals (1:16, 240 g). For vaskede kaffer (1:17): hell <b>115 g</b> i siste helling, så vekta ender på 255 g.',
+      '<span class="flagg">Merk:</span> siste helling starter «når det har rent helt ut» etter 2. helling, ikke på et fast tidspunkt. 1:40 og gjennomrent ved ca. 3:00 er anslag.'
+    ]
+  },
+  {
     id: 'aeropress-invertert',
     metode: 'aeropress',
     navn: 'AeroPress opp ned',
