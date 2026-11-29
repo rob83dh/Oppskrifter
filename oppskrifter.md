@@ -1,6 +1,6 @@
 # Oppskriftssamling
 
-Sist oppdatert: 29. november 2026 · **579 oppskrifter** · 199 hovedretter, 80 tilbehør, 68 saus/marinade, 61 supper, 43 småretter, 35 desserter, 32 grunnoppskrifter, 25 salater, 31 sjømat, 17 frokost, 13 brød, 7 bakverk
+Sist oppdatert: 29. november 2026 · **581 oppskrifter** · 199 hovedretter, 81 tilbehør, 69 saus/marinade, 61 supper, 43 småretter, 35 desserter, 32 grunnoppskrifter, 26 salater, 31 sjømat, 17 frokost, 13 brød, 7 bakverk
 
 ## Innhold
 
@@ -305,6 +305,7 @@ Sist oppdatert: 29. november 2026 · **579 oppskrifter** · 199 hovedretter, 80 
 | T100 | [Hellstrøms pesto](#t100-hellstrøms-pesto) | Saus/Marinade | Italiensk | 10 min | ca. 2 dl |
 | T101 | [Hellstrøms pesto med smør](#t101-hellstrøms-pesto-med-smør) | Saus/Marinade | Italiensk | 10 min | ca. 2,5 dl |
 | T102 | [Hellstrøms gremolata](#t102-hellstrøms-gremolata) | Saus/Marinade | Italiensk | 10 min | ca. 1 dl |
+| T147 | [Salsa verde – italiensk grønn saus](#t147-salsa-verde--italiensk-grønn-saus) | Saus/Marinade | Italiensk | 10 min + trekketid | 5 |
 | T108 | [Hellstrøms vinaigrette med balsamico](#t108-hellstrøms-vinaigrette-med-balsamico) | Saus/Marinade | Italiensk | 5 min | ca. ¾ dl |
 | T115 | [Hellstrøms tomatsaus](#t115-hellstrøms-tomatsaus) | Saus/Marinade | Italiensk | ca. 30 min | ca. 5 dl |
 | SU23 | [Hellstrøms parmesansuppe](#su23-hellstrøms-parmesansuppe) | Suppe | Italiensk | ca. 45 min | 4 |
@@ -453,6 +454,7 @@ Sist oppdatert: 29. november 2026 · **579 oppskrifter** · 199 hovedretter, 80 
 | T46 | [Alex Schulmans ostsås – svensk blåmuggostsaus](#t46-alex-schulmans-ostsås--svensk-blåmuggostsaus) | Saus/Marinade | Svensk | ca. 30 min | ca. 5 dl, 4 porsjoner |
 | T47 | [Guacamole](#t47-guacamole) | Tilbehør | Meksikansk | 15 min | ca. 4 dl |
 | T145 | [Kandiserte jalapeños (Cowboy Candy)](#t145-kandiserte-jalapeños-cowboy-candy) | Tilbehør | Amerikansk | 15 min + 1 ukes modning | ca. 8,5 dl |
+| T148 | [Fennikelslaw med anis og rødvinseddik](#t148-fennikelslaw-med-anis-og-rødvinseddik) | Tilbehør · Salat | Amerikansk | 15 min + 1 t i kjøleskap | 8 |
 | T49 | [Ristet maisrøre med frossen feta](#t49-ristet-maisrøre-med-frossen-feta) | Tilbehør | Meksikansk-inspirert | ca. 30 min | ca. 4 dl |
 | T50 | [Pommes Anna](#t50-pommes-anna) | Tilbehør | Fransk | ca. 2½ t | 6 |
 | T51 | [Hasselbackpoteter med hvitløkssmør](#t51-hasselbackpoteter-med-hvitløkssmør) | Tilbehør | Svensk | ca. 25 min | 4 |
@@ -651,7 +653,7 @@ Sist oppdatert: 29. november 2026 · **579 oppskrifter** · 199 hovedretter, 80 
 
 ## Lett og proteinrik
 
-82 retter med minst 30 g protein og under 700 kcal per porsjon. Listen lages på nytt automatisk hver gang samlingen publiseres, beregnet fra ingredienslistene med `naering.py`. Tallene er anslag med rundt 15 % usikkerhet, siden kokesvinn, merkevarer og uveide ingredienser slår inn. Retter like under proteingrensen (28–30 g) eller like over 700 kcal er tatt med. Der kilden selv oppgir næringsinnhold, brukes kildens tall. Retter der viktige ingredienser mangler mengde, er holdt utenfor. 506 av samlingens oppskrifter har porsjonsantall og kan beregnes.
+82 retter med minst 30 g protein og under 700 kcal per porsjon. Listen lages på nytt automatisk hver gang samlingen publiseres, beregnet fra ingredienslistene med `naering.py`. Tallene er anslag med rundt 15 % usikkerhet, siden kokesvinn, merkevarer og uveide ingredienser slår inn. Retter like under proteingrensen (28–30 g) eller like over 700 kcal er tatt med. Der kilden selv oppgir næringsinnhold, brukes kildens tall. Retter der viktige ingredienser mangler mengde, er holdt utenfor. 508 av samlingens oppskrifter har porsjonsantall og kan beregnes.
 
 | # | Rett | kcal | Protein |
 |---|------|------|---------|
@@ -12348,7 +12350,7 @@ Porchetta på norsk vis: tynnribbe rullet rundt et fyll av ristet fennikel og pe
 10. **Pop svoren.** Skru opp til **230 °C**, gjerne med grillfunksjon, og følg nøye med. Når oversiden har poppet, snur du rullen 45 grader så sidene også blir sprø. Fortsett rundt til hele rullen er sprø.
 11. **Hvil.** Ta rullen ut og la den hvile i **20–30 minutter**. Fjern hyssingen og skjær i skiver.
 
-**Servering:** fennikelslaw, salsa verde og ovnsbakte poteter.
+**Servering:** [fennikelslaw (T148)](#t148-fennikelslaw-med-anis-og-rødvinseddik), [salsa verde (T147)](#t147-salsa-verde--italiensk-grønn-saus) og ovnsbakte poteter.
 
 ### Notater
 
@@ -12358,7 +12360,7 @@ Porchetta på norsk vis: tynnribbe rullet rundt et fyll av ristet fennikel og pe
 - **Krydderblandingen tåler å være grov.** Knus fennikel og pepper bare så mye at kornene sprekker, så får du små smaksbiter i fyllet.
 - **Saltmengden** er 1–2 ss i fyllet og et tynt lag på svoren. Til 2,5 kg kjøtt gir 2 ss i fyllet en godt saltet porchetta. Velg 1 ss hvis du serverer salt tilbehør. *(Presisering lagt til.)*
 - **Ripsgeléen** gir en søtlig, juleaktig smak på innsiden. Den kan sløyfes, og tyttebærsyltetøy fungerer også.
-- **Salsa verde** her betyr den italienske, med persille, kapers, ansjos, sitron og olivenolje. Den finnes ikke i samlingen ennå. [Hellstrøms salsa verde (T98)](#t98-hellstrøms-salsa-verde) er en annen saus med samme navn, laget på jalapeño og koriander.
+- **Salsa verde** her betyr den italienske, med persille, kapers, ansjos, sitron og olivenolje: se [T147](#t147-salsa-verde--italiensk-grønn-saus). [Hellstrøms salsa verde (T98)](#t98-hellstrøms-salsa-verde) er en annen saus med samme navn, laget på jalapeño og koriander.
 - **Rester** er gode kalde i skiver på brød, eller i en [rask cuban sandwich (S14)](#s14-rask-cuban-sandwich) i stedet for skinke.
 - **Beslektet:** [porchetta (nr. 74)](#74-porchetta) er Andy Cooks' italienske versjon med kammen rullet inn i sideflesket, til 12 personer. [Langtidsstekt ribbe (nr. 186)](#186-langtidsstekt-ribbe) er den norske julemetoden med samme kjøttstykke.
 
@@ -18642,6 +18644,7 @@ Jalapeño og koriander kjørt glatt med to eggeplommer og to desiliter olivenolj
 - **Rå eggeplommer betyr kort holdbarhet.** Kilden skriver flere dager i kjøleskap; regn med to–tre for sikkerhets skyld. *(Presisert.)*
 - **Kilden foreslår den** til grillede grønnsaker, grillet kjøtt og stekt fisk.
 - **Beslektet:** [grønn olje (T106)](#t106-hellstrøms-grønne-olje) har samme grønne farge uten egg, og [guacamolen (T96)](#t96-hellstrøms-guacamole) er den andre grønne, meksikansk-inspirerte sausen i boka.
+- **Den italienske salsa verde** med persille, kapers og ansjos finnes som [T147](#t147-salsa-verde--italiensk-grønn-saus).
 
 ---
 
@@ -20303,6 +20306,86 @@ Grønt hvitløkssmør blendet med persille og en grønn chili, smurt rikelig på
 - **Smøret blir til overs.** 200 g er mer enn én baguette trenger. Rull resten i plastfolie og frys det – det holder seg i flere måneder og er godt på biff, poteter og grillet fisk. *(Lagt til.)*
 - **Sponset innhold:** videoen er en annonse for Castello.
 - **Beslektet:** [achari hvitløksbrød med mozzarella og honning (T59)](#t59-achari-hvitløksbrød-med-mozzarella-og-honning) er den krydrede indiske varianten, og [puttanesca-torsk med hvitløksbrød (SJ14)](#sj14-puttanesca-torsk-med-hvitløksbrød) serverer hvitløksbrød til fisk.
+
+---
+
+## T147. Salsa verde – italiensk grønn saus
+
+**Kilde:** Knut Pettersen, matoppskrift.no · **Kjøkken:** Italiensk · **Tid:** 10 min + et par timer trekketid · **Porsjoner:** 5
+
+Den klassiske italienske grønne sausen: finhakket persille, ansjos, kapers, hvitløk og sitron rørt sammen med olivenolje. Frisk og salt, og laget for å skjære gjennom fett kjøtt som porchetta, bollito misto og lam.
+
+### Ingredienser
+
+- Ca. 30 g bladpersille, finhakket *(1 potte – omregnet fra 1,5 dl hakket)*
+- 6–8 ansjosfileter, eller 6 sardeller
+- 1 ss kapers
+- Saften av ½ sitron
+- 3–4 hvitløksfedd, presset *(kilden skriver «ca. 3,5 fedd»)*
+- 1 dl olivenolje
+- Nykvernet sort pepper
+- Salt
+
+### Fremgangsmåte
+
+1. **Hakk.** Finhakk persillen, og hakk ansjos og kapers. Legg alt i en bolle.
+2. **Bland.** Press over sitronsaften, og ha i presset hvitløk og olivenolje. Krydre med pepper, men vent med saltet.
+3. **La den trekke** i et par timer. Smak til med salt om nødvendig – ansjos og kapers er salte fra før.
+
+### Notater
+
+- **Hakk for hånd** hvis du har tid. Det gir en grovere saus der hver ingrediens smaker for seg. Stavmikser eller kjøkkenmaskin går raskere, men da blir den en jevn grønn puré. Kjør i så fall bare noen korte støt.
+- **Hvitløken er kraftig.** 3–4 fedd rå hvitløk dominerer. Start med 1–2 fedd hvis sausen skal til fint kjøtt eller fisk. *(Lagt til.)*
+- **Holdbarhet:** flere dager tildekket i kjøleskapet. Persillen mørkner etter et døgn, men smaken holder seg. Hell gjerne et tynt lag olje over.
+- **Bruk:** kokt eller stekt fisk, kokt kjøtt som lam og okse, kokte poteter og grønnsaker – og [porchetta av tynnribbe (nr. 229)](#229-porchetta-av-tynnribbe--detserveres-sin-versjon).
+- **Variasjoner:** mange italienske versjoner har også litt dijonsennep, rødvinseddik i stedet for sitron, en håndfull mynte eller basilikum, eller brød bløtlagt i eddik for å binde sausen. *(Bakgrunn lagt til.)*
+- **Ikke forveksle med** [Hellstrøms salsa verde (T98)](#t98-hellstrøms-salsa-verde), som er en emulsjon av jalapeño, koriander og eggeplommer, eller den meksikanske salsa verde med tomatillo. **Beslektet:** [gremolata (T102)](#t102-hellstrøms-gremolata) og [chimichurri (T14)](#t14-chimichurri) er nære slektninger.
+
+---
+
+## T148. Fennikelslaw med anis og rødvinseddik
+
+**Kilde:** nummeruke.no («Fennikelsalat») · **Kjøkken:** Amerikansk · **Tid:** 15 min + minst 1 time i kjøleskap · **Porsjoner:** 8 *(kilden oppgir 4 – se notat)*
+
+Sprø coleslaw der fennikel og kål vendes i en syrlig dressing av majones, rødvinseddik og ristede fennikel- og anisfrø. Frisk og lett nok til å stå ved siden av fett svinekjøtt.
+
+### Ingredienser
+
+**Dressing**
+- 1 ss fennikelfrø
+- 1 ss anisfrø
+- 75 g majones *(ca. 5 ss – omregnet fra 0,8 dl)*
+- 1,2 dl rødvinseddik
+- ½ ts + ¼ ts salt
+- ½ ts sort pepper
+
+**Salat**
+- 2 mellomstore fennikelknoller, 450–700 g, stilkene fjernet *(spar de grønne fennikelbladene)*
+- 1 ss sitronsaft
+- 1 lite hode hvitkål eller savoykål, ca. 1 kg *(omregnet – se notat)*
+- 1 stor gulrot, grovt revet
+- 1 liten rødløk, delt i to og skåret i tynne skiver på langs
+- 10 g bladpersille, finhakket *(omregnet fra 0,6 dl)*
+
+### Fremgangsmåte
+
+1. **Rist frøene.** Rist fennikel- og anisfrø i en tørr, tykkbunnet panne på middels varme til de er lett brune. Avkjøl.
+2. **Kvern dem grovt** i en krydderkvern eller morter.
+3. **Dressingen.** Visp sammen de malte frøene, majones, rødvinseddik, salt og pepper.
+4. **Fennikelen.** Del knollene i to på langs og skjær ut kjernen. Skjær i tynne skiver på tvers og vend med sitronsaften i en stor bolle. Finhakk en liten neve av de grønne fennikelbladene og ha dem i.
+5. **Kålen.** Del kålen i fire, skjær ut stokken og skjær i tynne strimler på tvers.
+6. **Bland** kål, fennikel, gulrot, løk, persille og dressingen godt.
+7. **La salaten stå** tildekket i kjøleskapet i **minst 1 time**, så smakene setter seg og kålen mykner litt.
+
+### Notater
+
+- **Kålmengden er feil i kilden.** Den skriver «ca. 2–2,5 kg», som er en omregningsfeil fra amerikanske 2–2½ pund. Riktig er ca. 1 kg, et lite kålhode. *(Rettet.)*
+- **Porsjonene.** Med 1 kg kål og to fennikelknoller blir det en stor bolle, nok til ca. 8 som tilbehør. Til 4 kan du halvere alt. *(Rettet fra kildens 4.)*
+- **Anisfrø** finnes i krydderhyllen på større butikker og i innvandrerbutikker. Mangler du det, bruk dobbelt mengde fennikelfrø.
+- **Tynne skiver er alt.** Bruk mandolin om du har, men med fingerbeskytter. Tykke fennikelskiver blir seige.
+- **Sitronsaften** hindrer fennikelen i å bli brun mens du skjærer resten.
+- **Holdbarhet:** best samme dag. Dagen etter er den bløtere, men fortsatt god.
+- **Passer til** [porchetta av tynnribbe (nr. 229)](#229-porchetta-av-tynnribbe--detserveres-sin-versjon), grillet svinekjøtt og pulled pork. **Beslektet:** [sesamcoleslaw (T4)](#t4-sesamcoleslaw) er en asiatisk slaw uten majones.
 
 ---
 
