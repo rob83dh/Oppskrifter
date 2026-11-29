@@ -1,6 +1,6 @@
 # Oppskriftssamling
 
-Sist oppdatert: 2. november 2026 · **578 oppskrifter** · 198 hovedretter, 80 tilbehør, 68 saus/marinade, 61 supper, 43 småretter, 35 desserter, 32 grunnoppskrifter, 25 salater, 31 sjømat, 17 frokost, 13 brød, 7 bakverk
+Sist oppdatert: 29. november 2026 · **579 oppskrifter** · 199 hovedretter, 80 tilbehør, 68 saus/marinade, 61 supper, 43 småretter, 35 desserter, 32 grunnoppskrifter, 25 salater, 31 sjømat, 17 frokost, 13 brød, 7 bakverk
 
 ## Innhold
 
@@ -244,6 +244,7 @@ Sist oppdatert: 2. november 2026 · **578 oppskrifter** · 198 hovedretter, 80 t
 | 72 | [Lasagna](#72-lasagna) | Hovedrett | Italiensk | ca. 6 t totalt | 8 |
 | 73 | [Tagliatelle al Ragù](#73-tagliatelle-al-ragù) | Hovedrett | Italiensk | ca. 5 t | 6 |
 | 74 | [Porchetta](#74-porchetta) | Hovedrett | Italiensk | 24–48 t tørking + ca. 4 t steking | 12 |
+| 229 | [Porchetta av tynnribbe – detserveres sin versjon](#229-porchetta-av-tynnribbe--detserveres-sin-versjon) | Hovedrett | Italiensk-inspirert | ca. 4½ t + 1–2 døgn | 5 |
 | 220 | [Carbonara × amatriciana-hybrid](#220-carbonara--amatriciana-hybrid) | Hovedrett | Italiensk | ca. 30 min | 2 |
 | 221 | [Min beste italienske bolognese](#221-min-beste-italienske-bolognese) | Hovedrett | Italiensk | ca. 45 min aktivt + 2,5–4 t på svak varme | 8–10 (ikke oppgitt i kilden) |
 | 222 | [Creamy bolognese rigatoni](#222-creamy-bolognese-rigatoni) | Hovedrett | Italiensk-inspirert | ca. 40 min | 3–4 (ikke oppgitt i kilden) |
@@ -650,7 +651,7 @@ Sist oppdatert: 2. november 2026 · **578 oppskrifter** · 198 hovedretter, 80 t
 
 ## Lett og proteinrik
 
-82 retter med minst 30 g protein og under 700 kcal per porsjon. Listen lages på nytt automatisk hver gang samlingen publiseres, beregnet fra ingredienslistene med `naering.py`. Tallene er anslag med rundt 15 % usikkerhet, siden kokesvinn, merkevarer og uveide ingredienser slår inn. Retter like under proteingrensen (28–30 g) eller like over 700 kcal er tatt med. Der kilden selv oppgir næringsinnhold, brukes kildens tall. Retter der viktige ingredienser mangler mengde, er holdt utenfor. 505 av samlingens oppskrifter har porsjonsantall og kan beregnes.
+82 retter med minst 30 g protein og under 700 kcal per porsjon. Listen lages på nytt automatisk hver gang samlingen publiseres, beregnet fra ingredienslistene med `naering.py`. Tallene er anslag med rundt 15 % usikkerhet, siden kokesvinn, merkevarer og uveide ingredienser slår inn. Retter like under proteingrensen (28–30 g) eller like over 700 kcal er tatt med. Der kilden selv oppgir næringsinnhold, brukes kildens tall. Retter der viktige ingredienser mangler mengde, er holdt utenfor. 506 av samlingens oppskrifter har porsjonsantall og kan beregnes.
 
 | # | Rett | kcal | Protein |
 |---|------|------|---------|
@@ -4218,6 +4219,7 @@ Italiensk svinestek: sideflesk rullet rundt indrefileten med en urtemarinade av 
 - **Skjær bare det du skal spise.** Rullen holder seg saftig så lenge den er hel. 3 dager i kjøleskap. Varm skiver på 180 °C i 10–15 minutter — eller spis den kald i et rundstykke, som kilden anbefaler.
 - **Andre retter på svinesideflesk:** [siu yuk](#42-sprøstekt-svinesideflesk-siu-yuk), [buta no kakuni](#49-buta-no-kakuni--japansk-braisert-svinesideflesk) og [samgyeopsal](#50-samgyeopsal--koreansk-grillet-svinesideflesk-med-kimchiris).
 - Fra samme forfatter som [lasagnen](#72-lasagna), [Tagliatelle al Ragù](#73-tagliatelle-al-ragù) og [pestoen](#t13-pesto).
+- **Sammenlign med** [porchetta av tynnribbe (nr. 229)](#229-porchetta-av-tynnribbe--detserveres-sin-versjon), en norsk variant med benfri tynnribbe, appelsinskall og ripsgelé, stekt lavt på 130 °C og avsluttet med grill.
 
 ---
 
@@ -10066,7 +10068,7 @@ Sju timer i ovnen, fra 170 ned til 90 og opp igjen til 210. Metoden bygger på e
 - **Følg med de siste tjue minuttene.** Fra 210 °C til grillfunksjon er det liten margin mellom perfekt poffet svor og svidd.
 - **Kraften i formen** blir til sjysaus, med grønnsakene som har trukket i den siden klokka 15.
 - **Holdbarhet:** 3 døgn i kjøleskap. Oppvarmet ribbe får aldri skorpen tilbake – skjær den heller i skiver og stek dem sprø i panne.
-- **Beslektet:** [ovnsstekt svinekam med dijon og rosmarin (nr. 107)](#107-ovnsstekt-svinekam-med-dijon-og-rosmarin) er samme dyr i kortversjon, og [hasselbackpoteter – Matprat sin versjon (T62)](#t62-hasselbackpoteter--matprat-sin-versjon) eller [pommes Anna (T50)](#t50-pommes-anna) hører til bordet.
+- **Beslektet:** [ovnsstekt svinekam med dijon og rosmarin (nr. 107)](#107-ovnsstekt-svinekam-med-dijon-og-rosmarin) er samme dyr i kortversjon, og [hasselbackpoteter – Matprat sin versjon (T62)](#t62-hasselbackpoteter--matprat-sin-versjon) eller [pommes Anna (T50)](#t50-pommes-anna) hører til bordet. [Porchetta av tynnribbe (nr. 229)](#229-porchetta-av-tynnribbe--detserveres-sin-versjon) er samme kjøttstykke rullet med urter på italiensk vis.
 
 ---
 
@@ -12300,6 +12302,65 @@ Krydret lam brunet hardt og kokt mørt i en tomat- og kraftsaus med tørket chil
 - **Fårikålkjøtt er et godt og billig valg** fordi beina gir smak til sausen, men det gir en del bein på tallerkenen. Lammebog i terninger gir samme smak uten bein.
 - **Ali nazik** er en rett fra Gaziantep i Tyrkia. Originalen er grillet eller stekt lam på røykfylt aubergineyoghurt med tomatsmør over. Dette er en braisert hverdagsvariant.
 - **Beslektet:** [tyrkisk-inspirert kjøttdeig med sprø poteter og hvitløksyoghurt (nr. 227)](#227-tyrkisk-inspirert-kjøttdeig-med-sprø-poteter-og-hvitløksyoghurt) er samme forfatter og samme kjøtt-og-yoghurt-idé, og [Hellstrøms auberginekompott (T84)](#t84-hellstrøms-auberginekompott) er en annen bruk av ovnsbakt aubergine. Til braisert lam, se [lammeskank i rødvin (nr. 187)](#187-lammeskank-i-rødvin).
+
+---
+
+## 229. Porchetta av tynnribbe – detserveres sin versjon
+
+**Kilde:** @detserveres (Instagram, 144 likes, november 2026) · **Kjøkken:** Italiensk-inspirert · **Tid:** ca. 4½ t + 1–2 døgn i kjøleskap · **Porsjoner:** 5
+
+Porchetta på norsk vis: tynnribbe rullet rundt et fyll av ristet fennikel og pepper, appelsinskall, hvitløk og friske urter, smurt med grov sennep og ripsgelé. Rullen tørker i kjøleskapet i ett til to døgn, stekes lavt til 70 °C og avsluttes på høy varme til svoren popper. Et alternativ til julerribba.
+
+### Ingredienser
+
+- 2,5 kg tynnribbe med svor, **uten bein** *(se notat)*
+- 2½ ts fennikelfrø
+- 2 ts hel sort pepper
+- ¼ ts tørket chili
+- 1–2 ss salt til krydderblandingen, pluss salt til svoren
+- Revet skall av 1 appelsin
+- 5 hvitløksfedd, finhakket
+- ½ potte rosmarin, finhakket
+- ½ potte timian, plukket
+- 1 potte bladpersille, finhakket
+- 4 ss grov sennep
+- 4 ss ripsgelé *(kan sløyfes eller byttes med annen gelé eller syltetøy)*
+- Olivenolje
+
+**Du trenger også:** morter, kjøkkenhyssing, rist og ildfast form eller langpanne, steketermometer.
+
+### Fremgangsmåte
+
+**1–2 døgn før**
+
+1. **Krydderblandingen.** Rist pepper og fennikelfrø i en tørr panne i ca. **3 minutter**, til det dufter. Knus dem i en morter sammen med salt og tørket chili.
+2. **Urtefyllet.** Bland krydderblandingen med appelsinskall, hvitløk, rosmarin, timian og persille.
+3. **Snitt svoren** i diagonale striper ned i fettet, uten å skjære ned i kjøttet.
+4. **Brett ut kjøttet.** Snu ribba med kjøttsiden opp. På siden du skal begynne å rulle fra, skjærer du et snitt halvveis ned i kjøttet, på midten og langs med svoren, slik at du kan brette ut kjøttet som en bok. Ikke skjær helt gjennom – det skal henge sammen i enden.
+5. **Fyll og rull.** Smør sennep og ripsgelé tynt over kjøttsiden og fordel urtefyllet over. Rull først stykket du brettet ut, og rull deretter hele ribba stramt sammen med svoren ut. Knyt med hyssing rundt hele rullen, med et par cm mellomrom.
+6. **Tørk svoren.** Gni rullen inn med salt og sett den **udekket** i kjøleskapet over natten, gjerne i to døgn.
+
+**Stekedagen**
+
+7. **Forvarm ovnen** til **130 °C varmluft**.
+8. **Gjør klar svoren.** Tørk svoren godt med kjøkkenpapir og smør den inn med litt olivenolje og salt.
+9. **Stek lavt.** Legg rullen på en rist over en ildfast form eller et stekebrett, og stek i ca. **3–3½ timer**, til kjernetemperaturen er **70 °C**.
+10. **Pop svoren.** Skru opp til **230 °C**, gjerne med grillfunksjon, og følg nøye med. Når oversiden har poppet, snur du rullen 45 grader så sidene også blir sprø. Fortsett rundt til hele rullen er sprø.
+11. **Hvil.** Ta rullen ut og la den hvile i **20–30 minutter**. Fjern hyssingen og skjær i skiver.
+
+**Servering:** fennikelslaw, salsa verde og ovnsbakte poteter.
+
+### Notater
+
+- **Ribba må være uten bein.** Kilden sier bare «tynnribbe», men en ribbe med bein lar seg ikke rulle. Be slakteren om benfri tynnribbe med svor, eller skjær beina løs selv langs ribbeina. *(Presisering lagt til.)*
+- **Svoren skal tørke udekket.** Det er tørkingen i kjøleskapet som gir sprø svor, så ikke dekk den til. Tørk svoren igjen med kjøkkenpapir rett før stekingen.
+- **Følg med i den varme fasen.** Overgangen fra poppet til brent svor er kort på 230 °C med grill. Regn 15–30 minutter, men stå ved ovnen. *(Tidsanslag lagt til.)*
+- **Krydderblandingen tåler å være grov.** Knus fennikel og pepper bare så mye at kornene sprekker, så får du små smaksbiter i fyllet.
+- **Saltmengden** er 1–2 ss i fyllet og et tynt lag på svoren. Til 2,5 kg kjøtt gir 2 ss i fyllet en godt saltet porchetta. Velg 1 ss hvis du serverer salt tilbehør. *(Presisering lagt til.)*
+- **Ripsgeléen** gir en søtlig, juleaktig smak på innsiden. Den kan sløyfes, og tyttebærsyltetøy fungerer også.
+- **Salsa verde** her betyr den italienske, med persille, kapers, ansjos, sitron og olivenolje. Den finnes ikke i samlingen ennå. [Hellstrøms salsa verde (T98)](#t98-hellstrøms-salsa-verde) er en annen saus med samme navn, laget på jalapeño og koriander.
+- **Rester** er gode kalde i skiver på brød, eller i en [rask cuban sandwich (S14)](#s14-rask-cuban-sandwich) i stedet for skinke.
+- **Beslektet:** [porchetta (nr. 74)](#74-porchetta) er Andy Cooks' italienske versjon med kammen rullet inn i sideflesket, til 12 personer. [Langtidsstekt ribbe (nr. 186)](#186-langtidsstekt-ribbe) er den norske julemetoden med samme kjøttstykke.
 
 ---
 
@@ -21234,7 +21295,7 @@ Snarveien til en cubano: kokt skinke, ost, sennep og cornichoner i baguette, pre
 
 - **Majones på utsiden i stedet for smør er hovedgrepet.** Majones er olje og eggeplomme, tåler høyere varme enn smør uten å brenne, og gir en jevnere og sprøere skorpe. Grepet er velkjent fra grilled cheese – se [tomatsuppe med grilled cheese (SU8)](#su8-tomatsuppe-med-grilled-cheese) og [Rajjekosts versjon (SU18)](#su18-tomatsuppe-med-grilled-cheese--rajjekost-sin-versjon), som begge bruker smør i stedet.
 - **Presset er ikke valgfritt.** En cubano *er* en presset sandwich – det er derfor den heter *cubano prensado*. Loddet skal ligge på hele steketiden, og du skal presse den flat, ikke bare holde den nede. Har du panini-presse, er det riktig redskap.
-- **Dette er en snarvei, og kilden er ærlig om det.** En ekte cubano har både kokt skinke **og** langtidsstekt svinekjøtt – *lechón asado*, marinert i sitrus og hvitløk – og swiss cheese. Her er svinet utelatt og skinken doblet. Vil du nærme deg originalen, bruk restene av [porchetta (nr. 74)](#74-porchetta) eller [flæskesteg (nr. 132)](#132-flæskesteg-i-airfryer--dansk-svinestek-med-sprø-svor). *(Bakgrunn lagt til.)*
+- **Dette er en snarvei, og kilden er ærlig om det.** En ekte cubano har både kokt skinke **og** langtidsstekt svinekjøtt – *lechón asado*, marinert i sitrus og hvitløk – og swiss cheese. Her er svinet utelatt og skinken doblet. Vil du nærme deg originalen, bruk restene av [porchetta (nr. 74)](#74-porchetta), [porchetta av tynnribbe (nr. 229)](#229-porchetta-av-tynnribbe--detserveres-sin-versjon) eller [flæskesteg (nr. 132)](#132-flæskesteg-i-airfryer--dansk-svinestek-med-sprø-svor). *(Bakgrunn lagt til.)*
 - **Osttypen er ikke oppgitt.** En cubano bruker sveitserost – Jarlsberg eller Norvegia er nærmeste norske. Osten skal smelte, ikke bli oljete, så unngå de fetteste lagrede typene.
 - **Parmesanen er ikke tradisjonell**, men fungerer som saltdrysset til slutt. Riv den over mens smørbrødet er varmt, ikke i pannen.
 - **«Brenn av osten» krever gassbrenner**, som ikke alle har. Alternativet er å legge smørbrødene under grillelementet i ovnen i et minutt før lokket legges på – eller bare hoppe over steget. Det er en detalj, ikke en forutsetning. *(Presisering lagt til.)*
