@@ -769,6 +769,39 @@ var OPPSKRIFTER = [
       '<span class="flagg">Merk:</span> teksten under videoen sier 120 g melk, men i videoen sier hun ca. 125 g (en halv cup). 125 g er brukt. Vann: 75–80 g, ca. 5–6 ss.',
       'Vekt er ikke nødvendig – hun målte på øyemål lenge.'
     ]
+  },
+  {
+    id: 'matcha-pasta',
+    metode: 'matcha',
+    navn: 'Kremet matcha med pastametoden',
+    fra: '@niurycelene',
+    kort: 'Rør en tykk pasta av lite vann først, så blir matchaen kremet uten klumper',
+    kilde: '@niurycelene (TikTok, 3. sep. 2025), 118 400 likes',
+    lenke: 'https://www.tiktok.com/@niurycelene/video/7545760429604097311',
+    utenTimer: true,
+    kaffe: 2.5, vann: 38, temp: '80 °C',
+    und: '2,5 g matcha · 8 + 30 g vann · 80 °C · over is og melk',
+    fliser: [
+      {i: 'Matcha', dose: true}, {i: 'Vann til pasta', g: 8}, {i: 'Vann etterpå', g: 30},
+      {i: 'Temp', v: '80 °C'}, {i: 'Melk', g: 150}, {i: 'Is', v: 'Etter smak'}
+    ],
+    utstyr: ['Bambusvisp (chasen)', 'Sikt', 'Matchabolle eller bolle med rund bunn', 'Teskje', 'Glass', 'Vekt'],
+    forbered: [
+      'Varm vannet til <b>80 °C</b> <i>(Omregnet fra 175 °F.)</i>',
+      'Sikt <b>{k} g</b> matcha (ca. 1 ts) ned i bollen.'
+    ],
+    steg: [
+      {tekst: 'Lag pasta.', hvordan: 'Hell {g1} g varmt vann over matchaen og rør rundt med bambusvispen i 15–20 sekunder, til det blir en tykk, blank pasta som danner myke topper.', g: [8]},
+      {tekst: 'Tynn ut.', hvordan: 'Hell i {g1} g varmt vann til.', g: [30]},
+      {tekst: 'Visp.', hvordan: 'Rør først langs kantene så all matchaen blir med, og visp så raskt og jevnt i W- eller M-bevegelser i ca. 30 sekunder. Ikke press vispen mot bunnen – den kan bli ødelagt.'},
+      {tekst: 'Glatt ut.', hvordan: 'Senk tempoet gradvis til boblene forsvinner og overflaten er blank og kremet.'},
+      {tekst: 'Server.', hvordan: 'Fyll et glass med is og {g1} g melk, og hell matchaen over. Rør før du drikker.', g: [150]}
+    ],
+    notat: [
+      'Hele poenget er pastaen: med bare litt vann først løser pulveret seg helt opp, og resultatet blir kremet uten klumper.',
+      '<span class="flagg">Merk:</span> skjermteksten skriver «1 ss eller 8 g» og «3 ss eller 30 g» vann. En spiseskje vann veier ca. 15 g, så skjemålene stemmer ikke med grammene. Grammene er brukt, siden hun veier på vekt.',
+      '<span class="flagg">Merk:</span> videoen viser ikke hvor mye melk hun bruker. 150 g er lagt til etter hvor fullt glasset ser ut. Søtning nevnes ikke – tilsett etter smak.'
+    ]
   }
 ];
 
@@ -793,6 +826,7 @@ function mengde(i){
   for (var j = i - 1; j >= 0; j--) if (aktiv.steg[j].til != null){ forrige = aktiv.steg[j].til; break; }
   return g(aktiv.steg[i].til) - g(forrige);
 }
+function komma(n){ return String(n).replace('.', ','); }
 /* {g1}, {g2} … i et steg byttes med mengdene i s.g, regnet om etter dosen */
 function fyllMengder(s){
   return (s.hvordan || '').replace(/\{g(\d)\}/g, function(_, n){ return g(s.g[n - 1]); });
@@ -863,10 +897,10 @@ function tegnDetalj(){
     '<div class="tittelrad"><div><div class="fra">' + (o.fra || '') + '</div><div class="tittel">' + o.navn + '</div></div>' + stjerneHtml(o.id) + '</div>' +
     '<div class="kilde">' + (o.lenke ? '<a href="' + o.lenke + '" target="_blank" rel="noopener">' + o.kilde + '</a>' : o.kilde) + '</div>' +
     (o.fliser ? '<div class="tall">' + o.fliser.map(function(f){
-      return '<div class="t"><i>' + f.i + '</i><b>' + (f.dose ? dose + ' g' : f.g != null ? g(f.g) + ' g' : f.v) + '</b></div>';
+      return '<div class="t"><i>' + f.i + '</i><b>' + (f.dose ? komma(dose) + ' g' : f.g != null ? g(f.g) + ' g' : f.v) + '</b></div>';
     }).join('') + '</div>' :
     '<div class="tall">' +
-      '<div class="t"><i>Kaffe</i><b>' + dose + ' g</b></div>' +
+      '<div class="t"><i>Kaffe</i><b>' + komma(dose) + ' g</b></div>' +
       '<div class="t"><i>' + (o.vaeske || 'Vann') + '</i><b>' + g(o.vann) + ' g</b></div>' +
       '<div class="t"><i>Forhold</i><b>' + ratio(o) + '</b></div>' +
       '<div class="t"><i>Temp</i><b>' + o.temp + '</b></div>' +
@@ -874,14 +908,14 @@ function tegnDetalj(){
       '<div class="t"><i>Hellinger</i><b>' + o.steg.filter(function(s){ return s.til != null; }).length + '</b></div>') +
       '<div class="t"><i>Total tid</i><b>' + (lang(o) ? varighet(siste.t) : mmss(siste.t)) + '</b></div>' +
     '</div>') +
-    '<div class="dose">Dose <button type="button" id="mindre" aria-label="Mindre kaffe">−</button><b>' + dose +
+    '<div class="dose">Dose <button type="button" id="mindre" aria-label="Mindre kaffe">−</button><b>' + komma(dose) +
       ' g</b><button type="button" id="mer" aria-label="Mer kaffe">+</button>' +
       (dose !== o.kaffe ? '<button type="button" class="nullstill" id="nullstill">Original</button>' : '') + '</div>' +
     (o.kvern ? '<div class="kvern">Kvern: ' + o.kvern + '</div>' : '') +
     (o.utstyr ? '<h2>Utstyr</h2><ul class="utstyr"><li>' + o.utstyr.join('</li><li>') + '</li></ul>' : '') +
     '<h2>Forbered</h2><ol class="steg forb">' + o.forbered.map(function(f){
       return '<li><span class="tid">–</span><span class="node"></span><span class="stegtekst">' +
-        f.replace('{k}', dose) + '</span></li>';
+        f.replace('{k}', komma(dose)) + '</span></li>';
     }).join('') + '</ol>' +
     '<h2>Fremgangsmåte</h2><ol class="steg" id="tidslinje">' + stegHtml + '</ol>' +
     (o.notat ? '<h2>Notater</h2>' + o.notat.map(function(n){ return '<p class="notat">' + n + '</p>'; }).join('') : '') +
