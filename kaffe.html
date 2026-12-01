@@ -159,7 +159,8 @@ ol.steg li.gjort .node{background:var(--gronn);border-color:var(--gronn)}
 var METODER = [
   {id:'pourover', navn:'Pour over'},
   {id:'aeropress', navn:'AeroPress'},
-  {id:'iskaffe', navn:'Iskaffe'}
+  {id:'iskaffe', navn:'Iskaffe'},
+  {id:'matcha', navn:'Matcha'}
 ];
 
 var OPPSKRIFTER = [
@@ -733,6 +734,42 @@ var OPPSKRIFTER = [
       'Bonustips fra videoen: havremelk gir søtere islatte, helmelk gir mer fylde, og den er like god etter 72 timer i kjøleskapet.'
     ]
   }
+,
+  {
+    id: 'matcha-latte',
+    metode: 'matcha',
+    navn: 'Iskald matcha-latte',
+    fra: '@kaitlinzheng',
+    kort: 'Siktet matcha pisket med mikroskum, over is og melk',
+    kilde: '@kaitlinzheng (TikTok, 21. feb. 2025), 20 600 likes',
+    lenke: 'https://www.tiktok.com/@kaitlinzheng/video/7473969692349173022',
+    utenTimer: true,
+    kaffe: 4, vann: 80, temp: '80 °C',
+    und: '4 g matcha · 80 g vann · 125 g melk · 80 °C',
+    fliser: [
+      {i: 'Matcha', dose: true}, {i: 'Vann', g: 80}, {i: 'Temp', v: '80 °C'},
+      {i: 'Melk', g: 125}, {i: 'Søtning', g: 6}, {i: 'Is', v: 'Etter smak'}
+    ],
+    utstyr: ['Bambusvisp (chasen)', 'Sikt', 'Bolle med rund, flat bunn', 'Teskje eller bambusskje (chashaku)', 'Glass', 'Vekt (valgfritt)'],
+    forbered: [
+      'Varm vannet til <b>80 °C</b>.',
+      'Legg vispen i en kopp med varmt vann i minst 1 minutt, så spissene blir myke og ikke knekker. Gjør det hver gang.',
+      'Sikt <b>{k} g</b> matcha (ca. 2 ts, tre toppede bambusskjeer) ned i bollen, så det ikke blir klumper.'
+    ],
+    steg: [
+      {tekst: 'Rør ut.', hvordan: 'Hell {g1} g vann på 80 °C over matchaen. Rør i sirkler med vispen til pulveret er blandet inn.', g: [80]},
+      {tekst: 'Visp kraftig.', hvordan: 'Visp raskt fram og tilbake i W-bevegelser til det skummer med store bobler.'},
+      {tekst: 'Lag mikroskum.', hvordan: 'Senk tempoet og visp sakte fram og tilbake rett under overflaten, til boblene blir små og skummet tett og spenstig. Det gir rundere smak og demper bitterheten.'},
+      {tekst: 'Bygg latten.', hvordan: 'Fyll et glass med is, og ha i {g1} g søtning og {g2} g melk.', g: [6, 125]},
+      {tekst: 'Hell over.', hvordan: 'Hell matchaen sakte over melken, så lagene holder seg. Skyll bollen med en skvett vann eller melk og hell det i glasset. Rør godt så søtningen blandes inn.'}
+    ],
+    notat: [
+      'Søtning: hun bruker agave, men liker også lønnesirup og sukkerlake. 6 g er ca. 1 ts.',
+      'Melk: hva du vil – hun bruker havremelk fra Minor Figures.',
+      '<span class="flagg">Merk:</span> teksten under videoen sier 120 g melk, men i videoen sier hun ca. 125 g (en halv cup). 125 g er brukt. Vann: 75–80 g, ca. 5–6 ss.',
+      'Vekt er ikke nødvendig – hun målte på øyemål lenge.'
+    ]
+  }
 ];
 
 /* ============================================================ */
@@ -748,13 +785,17 @@ function varighet(s){
   if (s >= 60 && s % 60 === 0) return (s / 60) + ' min';
   return s >= 60 ? mmss(s) : s + ' s';
 }
-function lang(o){ return o.steg[o.steg.length - 1].t >= 3600; }  /* cold brew o.l.: ingen stoppeklokke */
+function lang(o){ return !o.utenTimer && o.steg[o.steg.length - 1].t >= 3600; }  /* cold brew o.l.: ingen stoppeklokke */
 function g(v){ return Math.round(v * dose / aktiv.kaffe); }
 /* vannet som helles i steg i – forskjellen fra forrige vektmål, ikke vekta totalt */
 function mengde(i){
   var forrige = 0;
   for (var j = i - 1; j >= 0; j--) if (aktiv.steg[j].til != null){ forrige = aktiv.steg[j].til; break; }
   return g(aktiv.steg[i].til) - g(forrige);
+}
+/* {g1}, {g2} … i et steg byttes med mengdene i s.g, regnet om etter dosen */
+function fyllMengder(s){
+  return (s.hvordan || '').replace(/\{g(\d)\}/g, function(_, n){ return g(s.g[n - 1]); });
 }
 function ratio(o){ return '1:' + (Math.round(o.vann / o.kaffe * 10) / 10).toString().replace('.', ','); }
 
@@ -769,8 +810,8 @@ function tegnListe(){
   $('kortene').innerHTML = liste.length ? liste.map(function(o){
     return '<div class="kort' + (erFav(o.id) ? ' fav' : '') + '" role="link" tabindex="0" data-id="' + o.id + '">' +
       '<div class="midt">' + (o.fra ? '<div class="fra">' + o.fra + '</div>' : '') + '<div class="tit">' + o.navn + '</div>' +
-      '<div class="und">' + o.kaffe + ' g · ' + o.vann + ' g ' + (o.vaeske || 'vann').toLowerCase() + ' · ' + ratio(o) + ' · ' + o.temp +
-      ' · ' + (lang(o) ? varighet(o.steg[o.steg.length - 1].t) : mmss(o.steg[o.steg.length - 1].t)) + '</div></div>' +
+      '<div class="und">' + (o.und ? o.und : o.kaffe + ' g · ' + o.vann + ' g ' + (o.vaeske || 'vann').toLowerCase() + ' · ' + ratio(o) + ' · ' + o.temp +
+      ' · ' + (lang(o) ? varighet(o.steg[o.steg.length - 1].t) : mmss(o.steg[o.steg.length - 1].t))) + '</div></div>' +
       stjerneHtml(o.id) + '</div>';
   }).join('') : '<div class="tom">Ingen oppskrifter her ennå.</div>';
 }
@@ -807,6 +848,8 @@ function stjerneHtml(id){
 function tegnDetalj(){
   var o = aktiv, siste = o.steg[o.steg.length - 1];
   var stegHtml = o.steg.map(function(s, i){
+    if (o.utenTimer) return '<li><span class="tid">' + (i + 1) + '</span><span class="node"></span><span class="stegtekst"><b>' +
+      s.tekst + '</b> ' + fyllMengder(s) + '</span></li>';
     var neste = o.steg[i + 1], meta = [];
     if (s.til != null) meta.push('til vekta viser ' + g(s.til) + ' g totalt');
     if (neste) meta.push(varighet(neste.t - s.t) + (neste.slutt ? ' til ferdig' : ' til neste'));
@@ -819,6 +862,9 @@ function tegnDetalj(){
   $('detalj').innerHTML =
     '<div class="tittelrad"><div><div class="fra">' + (o.fra || '') + '</div><div class="tittel">' + o.navn + '</div></div>' + stjerneHtml(o.id) + '</div>' +
     '<div class="kilde">' + (o.lenke ? '<a href="' + o.lenke + '" target="_blank" rel="noopener">' + o.kilde + '</a>' : o.kilde) + '</div>' +
+    (o.fliser ? '<div class="tall">' + o.fliser.map(function(f){
+      return '<div class="t"><i>' + f.i + '</i><b>' + (f.dose ? dose + ' g' : f.g != null ? g(f.g) + ' g' : f.v) + '</b></div>';
+    }).join('') + '</div>' :
     '<div class="tall">' +
       '<div class="t"><i>Kaffe</i><b>' + dose + ' g</b></div>' +
       '<div class="t"><i>' + (o.vaeske || 'Vann') + '</i><b>' + g(o.vann) + ' g</b></div>' +
@@ -827,7 +873,7 @@ function tegnDetalj(){
       (lang(o) ? '<div class="t"><i>Trekker</i><b>Kjøleskap</b></div>' :
       '<div class="t"><i>Hellinger</i><b>' + o.steg.filter(function(s){ return s.til != null; }).length + '</b></div>') +
       '<div class="t"><i>Total tid</i><b>' + (lang(o) ? varighet(siste.t) : mmss(siste.t)) + '</b></div>' +
-    '</div>' +
+    '</div>') +
     '<div class="dose">Dose <button type="button" id="mindre" aria-label="Mindre kaffe">−</button><b>' + dose +
       ' g</b><button type="button" id="mer" aria-label="Mer kaffe">+</button>' +
       (dose !== o.kaffe ? '<button type="button" class="nullstill" id="nullstill">Original</button>' : '') + '</div>' +
@@ -854,13 +900,14 @@ function tegnDetalj(){
 }
 function endreDose(d){
   if (start || pauset) return;            /* ikke endre midt i en brygging */
-  dose = Math.max(5, dose + d); tegnDetalj();
+  dose = Math.max(1, dose + d); tegnDetalj();
 }
 
 /* ---------- bryggepanel ---------- */
 var start = 0, pauset = 0, tikk = null, sistSteg = -1, kaldStart = 0;
 
 function panelHtml(){
+  if (aktiv.utenTimer) return '';
   if (lang(aktiv)) return '<div class="panel"><div class="klar" id="klar"></div>' +
     '<div class="knapper"><button type="button" class="start" id="kaldstart">Satt i gang nå</button></div></div>';
   return '<div class="panel">' +
@@ -893,7 +940,7 @@ function startTikk(){ stoppTikk(); tikk = setInterval(oppdater, 200); }
 function stoppTikk(){ if (tikk){ clearInterval(tikk); tikk = null; } }
 
 function oppdater(){
-  if (!aktiv) return;
+  if (!aktiv || aktiv.utenTimer) return;
   var o = aktiv, li = document.querySelectorAll('#tidslinje li');
 
   if (lang(o)){
