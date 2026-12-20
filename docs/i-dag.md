@@ -19,9 +19,9 @@ All kommunikasjon på norsk. Korte, direkte svar. Ikke gjett: sjekk kode og file
 
 ## Ukeplaner i databasen (fra desember 2026)
 - Appen viser uka som inneholder dagens dato, ellers den neste planlagte. Flere uker kan derfor legges inn på forhånd.
-- Planer legges inn med skript i `~/Apps/idag/planer/` (se `treningsplan_2026-12-20.py`: periodeplan i `plan_uker` + detaljerte uker 52, 53 og 1). Skriptene erstatter uker med samme startdato.
+- Planer legges inn med skript i `~/Apps/idag/planer/` (se `treningsplan_2026-12-20.py`: periodeplan i `plan_uker` + detaljerte uker 52–6). Skriptene erstatter uker med samme startdato.
 - Fra 20.12.2026 lages **bare treningsplan, ikke mat**, til Rob sier noe annet. Matdelen i dagsvisningen skjules når uka ikke har måltider.
-- Periodeplanen startet på nytt i uke 52 fra faktisk nivå (25–35 km/uke): 38 → 54 km før Winterrun, topp 72 km i april, sjekkpunkt for 5:30-målet ved langtur 30 km i uke 11.
+- Periodeplanen startet på nytt i uke 52 fra faktisk nivå (25–35 km/uke). Asia-ferie 8.1–13.2.2027 (Tokyo, Taipei, Hong Kong, Bangkok, Koh Ngai, Kuala Lumpur, Singapore; reiseruta står i `~/asia2027/build.py`): 20–36 km/uke, byturer og hotellgym, uker 1–6 er lagt inn i detalj. **Winterrun er tatt ut** (Rob er på Koh Ngai). Fra uke 7: 46 → 64 km, topp 70 km i april, sjekkpunkt for 5:30-målet ved langtur 30 km i uke 13.
 - Rob har aldri løpt over 54,7 km på en uke (2026). I uker over 60 km er styrke kuttet til én økt (bein).
 
 ## Strava-synk (`~/Apps/idag/strava.py`, desember 2026)
@@ -75,7 +75,7 @@ Måle vekt og midje → gå gjennom avvik forrige uke mot Strava → lage neste 
 - Alle langturer skal ha et km-mål.
 - SATS-intervalltimen er fast og skal ikke endres. Ikke to intervalldager i uka.
 - Mønster (høst 2026): man bein · tir intervall/rolig · ons dobbeltøkt løp + boksing · tor fri · fre styrke superset · lør styrke bryst/rygg · søn langtur. Jobbpendling med løping (9 km hver vei) gir mesteparten av volumet.
-- Hovedmål: Ecotrail Oslo 50 km 29. mai 2027, under 5:30 (forrige gang 6:13). Også Winterrun 10 km 30.01.27 og Holmenkollstafetten etappe 1 08.05.27.
+- Hovedmål: Ecotrail Oslo 50 km 29. mai 2027, under 5:30 (forrige gang 6:13). Også Holmenkollstafetten etappe 1 08.05.27. (Winterrun 30.01.27 utgår – Asia-ferie.)
 - Strava: serveren synker selv (se over), og Strava-connectoren er tilgjengelig i Claude Code.
 
 ## Ønsket videre
