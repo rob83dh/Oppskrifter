@@ -28,6 +28,9 @@ verktoy/hent_video.py   ← tekst, tale og skjermbilder fra TikTok/Instagram/You
 .video/                 ← arbeidsmappe for videoer, ignoreres av git
 ```
 
+`i-dag.html` (ukeplan for middager og trening) har egne regler, beskrevet i
+@docs/i-dag.md.
+
 HTML-filene redigeres aldri for hånd for å endre oppskrifter. Appen leser
 ikke `oppskrifter.md` selv; den ser bare det som er injisert.
 
