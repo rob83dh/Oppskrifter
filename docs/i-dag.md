@@ -22,6 +22,7 @@ All kommunikasjon på norsk. Korte, direkte svar. Ikke gjett: sjekk kode og file
 - Planer legges inn med skript i `~/Apps/idag/planer/` (se `treningsplan_2026-12-20.py`: periodeplan i `plan_uker` + detaljerte uker 52, 53 og 1). Skriptene erstatter uker med samme startdato.
 - Fra 20.12.2026 lages **bare treningsplan, ikke mat**, til Rob sier noe annet. Matdelen i dagsvisningen skjules når uka ikke har måltider.
 - Periodeplanen startet på nytt i uke 52 fra faktisk nivå (25–35 km/uke): 38 → 54 km før Winterrun, topp 72 km i april, sjekkpunkt for 5:30-målet ved langtur 30 km i uke 11.
+- Rob har aldri løpt over 54,7 km på en uke (2026). I uker over 60 km er styrke kuttet til én økt (bein).
 
 ## Strava-synk (`~/Apps/idag/strava.py`, desember 2026)
 - Egen Strava-API-app «I dag» (klient-ID 310010). Nøklene ligger i `~/Apps/idag/.strava.env`, tokens i tabellen `strava_token`. Koble på nytt: `/strava/koble` (alle tre tilganger må stå på, ellers feiler aktivitetskallene med 401).
