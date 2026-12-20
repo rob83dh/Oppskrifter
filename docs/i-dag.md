@@ -11,11 +11,21 @@ All kommunikasjon på norsk. Korte, direkte svar. Ikke gjett: sjekk kode og file
 
 ## Flask-server
 - **Kjører på Mac mini** fra `~/Apps/idag` (venv `~/Apps/venv`), port 5050, via launchd `~/Library/LaunchAgents/no.robhusholdning.idag.plist` (KeepAlive, passord satt i plisten). Databasen der er den levende; siste uke i den er uke 40 (28.09–04.10.2026).
+- Adresse (bare i Tailscale-nettet, HTTPS via `tailscale serve`): https://robert-sin-mac-mini.tail4d253c.ts.net:8443. Restart: `launchctl kickstart -k gui/$(id -u)/no.robhusholdning.idag`.
+- `~/Apps/idag` har et eget lokalt git-repo (ingen remote). `idag.db`, `.secret_key`, `.strava.env`, logger og xlsx er utelatt i `.gitignore`. Commit endringer der.
+- Innlogging: vanlig skjema på `/login?neste=<sti>`; skriptet bruker header `X-Stille: 1` for stille auto-innlogging.
 - `i-dag-server/` i repoet er en eldre kopi fra Mac Air. Endre i `~/Apps/idag`, ikke her.
+
+## Strava-synk (`~/Apps/idag/strava.py`, desember 2026)
+- Egen Strava-API-app «I dag» (klient-ID 310010). Nøklene ligger i `~/Apps/idag/.strava.env`, tokens i tabellen `strava_token`. Koble på nytt: `/strava/koble` (alle tre tilganger må stå på, ellers feiler aktivitetskallene med 401).
+- Bakgrunnstråd henter nye økter hvert 20. min fra 2026-08-01 og regner tid i pulssoner fra pulsstrømmen, med sonene fra Strava-profilen (0–115, 115–143, 143–158, 158–172, 172+). Lagres i `strava_aktiviteter`.
+- Endepunkter: `/api/strava/status`, `POST /api/strava/synk`, `/api/strava/aktiviteter?fra=&til=`, `/api/strava/uker` (km, antall, lengste tur og soner per ISO-uke).
+- I appen: «Fra Strava»-kort per dag, pulssoner siste fire uker og løpt km mot plan i Plan-fanen, og «Løpt så langt» fra Strava.
+- Til søndagsgjennomgangen: bruk disse endepunktene (eller Strava-connectoren) for avvik mot plan.
 - Hele mappa står i `.gitignore` og skal **aldri** pushes: den har `.secret_key`, `idag.db` (SQLite med uker, oppskrifter og matvareregister), `Matvareregister.xlsx` og logger med IP-adresser. Repoet er offentlig.
 - `app.py` + `schema.sql` + `requirements.txt`. Oppsett og migreringsrekkefølge står i `i-dag-server/README.md`. Start: `IDAG_PORT=5050 python3 app.py`. Sett `IDAG_PASSORD` før porten åpnes mot internett.
 - Endepunkt for dashboardet: `/api/okter?fra=dato&til=dato`. Frontend: `static/i-dag.html`.
-- Ukeskript: `sett_inn_uke.py`, `sett_inn_uke40.py`, `last_inn_uke7/8.py`, `uke39.json`. Siste uke i databasen er fra ca. 30.09.2026.
+- Ukeskript: `sett_inn_uke.py`, `sett_inn_uke40.py`, `last_inn_uke7/8.py`, `uke39.json`. Siste uke i databasen er uke 40 (28.09–04.10.2026); nye uker må legges inn.
 - **Stier må rettes** før bruk: `launchagents/no.robhusholdning.idag.plist` peker til `/Users/Robert/Desktop/Claude/ukesplan mat og trening`, `com.rob83dh.idag.plist` til `/Users/rob/idag-server`, og `last_inn_*`/`sett_inn_uke40.py` har `cd ~/Desktop/Claude/...`.
 - `i-dag-server/oppskrifter.md` og `oppskrifter.html` er kopier fra september. Den gjeldende samlingen ligger i roten av repoet.
 - Feilloggen viser at serveren var åpen mot internett og ble skannet av roboter (oktober). Ha innlogging på før den åpnes igjen. Ekstern adresse var http://robhusholdning.duckdns.org:5050. På Mac mini er Tailscale et alternativ.
@@ -58,8 +68,7 @@ Måle vekt og midje → gå gjennom avvik forrige uke mot Strava → lage neste 
 - SATS-intervalltimen er fast og skal ikke endres. Ikke to intervalldager i uka.
 - Mønster (høst 2026): man bein · tir intervall/rolig · ons dobbeltøkt løp + boksing · tor fri · fre styrke superset · lør styrke bryst/rygg · søn langtur. Jobbpendling med løping (9 km hver vei) gir mesteparten av volumet.
 - Hovedmål: Ecotrail Oslo 50 km 29. mai 2027, under 5:30 (forrige gang 6:13). Også Winterrun 10 km 30.01.27 og Holmenkollstafetten etappe 1 08.05.27.
-- Strava-connectoren er tilgjengelig i Claude Code (lesetilgang til aktiviteter).
+- Strava: serveren synker selv (se over), og Strava-connectoren er tilgjengelig i Claude Code.
 
 ## Ønsket videre
 - Skrive rett til GitHub (`rob83dh/Oppskrifter`), så den manuelle nedlastingen og opplastingen av `i-dag.html` hver uke forsvinner.
-- Ferdigstille ekstern tilgang til Flask-serveren på Mac mini (Tailscale eller DuckDNS + innlogging).
