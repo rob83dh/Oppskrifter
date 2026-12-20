@@ -12,7 +12,8 @@ All kommunikasjon på norsk. Korte, direkte svar. Ikke gjett: sjekk kode og file
 ## Flask-server
 - **Kjører på Mac mini** fra `~/Apps/idag` (venv `~/Apps/venv`), port 5050, via launchd `~/Library/LaunchAgents/no.robhusholdning.idag.plist` (KeepAlive, passord satt i plisten). Databasen der er den levende; siste uke i den er uke 40 (28.09–04.10.2026).
 - Adresse (bare i Tailscale-nettet, HTTPS via `tailscale serve`): https://robert-sin-mac-mini.tail4d253c.ts.net:8443. Restart: `launchctl kickstart -k gui/$(id -u)/no.robhusholdning.idag`.
-- `~/Apps/idag` har et eget lokalt git-repo (ingen remote). `idag.db`, `.secret_key`, `.strava.env`, logger og xlsx er utelatt i `.gitignore`. Commit endringer der.
+- `~/Apps/idag` er git-repoet `rob83dh/idag-server` (**privat**). `idag.db`, `.secret_key`, `.strava.env`, logger og xlsx er utelatt i `.gitignore`. Commit og push endringer der.
+- Backup: `backup_db.sh` kjøres kl. 03:15 hver natt (launchd `no.robhusholdning.idag-backup`) og legger `idag-ÅÅÅÅ-MM-DD.db` i iCloud Drive/`idag-backup`. Beholder 30 dager. Logg: `~/Apps/idag/backup.log`.
 - Innlogging: vanlig skjema på `/login?neste=<sti>`; skriptet bruker header `X-Stille: 1` for stille auto-innlogging.
 - `i-dag-server/` i repoet er en eldre kopi fra Mac Air. Endre i `~/Apps/idag`, ikke her.
 

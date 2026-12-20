@@ -91,6 +91,9 @@ og brødteksten.
 ## Git
 
 - Jobb direkte på `main`; én commit per økt eller per oppskrift er greit.
+- **Commit og push automatisk** når en oppgave er ferdig, uten å spørre først
+  (Rob, desember 2026). Gjelder også `~/Apps/idag` (i-dag-serveren). Sjekk at
+  ingen hemmeligheter, databaser eller logger blir med.
 - Ikke force-push. Ikke commit `__pycache__` eller midlertidige filer.
 - Store endringer på tvers av mange oppskrifter (språk, enheter): gjør dem i
   egne commits, slik at de kan reverseres hver for seg.
